@@ -4,7 +4,8 @@ import MainMenu from "../../components/MainMenu"
 import MobileMenu from "../../components/MobileMenu"
 import "./Header.scss"
 
-const Header = () => {
+const Header = (props) => {
+  const { menuItems } = props
   const [isShowMenu, setIsShowMenu] = useState(false)
 
   useEffect(() => {
@@ -26,7 +27,7 @@ const Header = () => {
       <div>
         <img src={LogoImage} alt="logo" />
       </div>
-      <MainMenu />
+      <MainMenu menuItems={menuItems} />
       <button
         className="btn-show-mobile-menu"
         onClick={() => setIsShowMenu(true)}

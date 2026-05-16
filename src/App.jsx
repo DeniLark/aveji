@@ -11,14 +11,46 @@ import Reviews from "./sections/Reviews"
 function App() {
   const feedbackRef = useRef(null)
 
+  const aboutRef = useRef(null)
+  const howWeWorkRef = useRef(null)
+  const projectsRef = useRef(null)
+  const reviewsRef = useRef(null)
+
+  const menuItems = [
+    {
+      text: "О нас",
+      ref: aboutRef
+    },
+    {
+      text: "Как мы работаем",
+      ref: howWeWorkRef
+    },
+    {
+      text: "Проекты",
+      ref: projectsRef
+    },
+    {
+      text: "Отзывы",
+      ref: reviewsRef
+    }
+  ]
+
   return (
     <div className="container">
-      <Header />
+      <Header menuItems={menuItems} />
       <Hero feedbackRef={feedbackRef} />
-      <About />
-      <HowWeWork />
-      <Projects />
-      <Reviews />
+      <div ref={aboutRef}>
+        <About />
+      </div>
+      <div ref={howWeWorkRef}>
+        <HowWeWork />
+      </div>
+      <div ref={projectsRef}>
+        <Projects />
+      </div>
+      <div ref={reviewsRef}>
+        <Reviews />
+      </div>
       <div ref={feedbackRef}>
         <Feedback />
       </div>

@@ -38,7 +38,10 @@ const Header = (props) => {
       </button>
       {isShowMenu &&
         <div className="header__mobile-menu">
-          <MobileMenu setIsShowMenu={setIsShowMenu} />
+          <MobileMenu
+            setIsShowMenu={setIsShowMenu}
+            menuItems={menuItems}
+          />
         </div>
       }
 

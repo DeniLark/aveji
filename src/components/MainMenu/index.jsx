@@ -1,5 +1,7 @@
 import { menuItems, phone } from "../../data/linksNavbar"
 import { handlerScroll } from "../../utilities/scroll"
+import MenuItem from "../MenuItem"
+import MenuItemPhone from "../MenuItemPhone"
 import "./MainMenu.scss"
 
 const MainMenu = (props) => {
@@ -12,41 +14,23 @@ const MainMenu = (props) => {
           <div className="main-menu__items">
             {menuItems.map(item => {
               return (
-                <MenuItem key={item.text} menuItem={item} />
+                <MenuItem
+                  key={item.text}
+                  menuItem={item}
+                  className="main-menu__item text-large"
+                />
               )
             })}
           </div>
           <div className="main-menu__phone">
-            <MenuItemPhone text={phone} />
+            <MenuItemPhone
+              className="main-menu__item text-large"
+              text={phone}
+            />
           </div>
         </ul>
       </nav>
     </div>
-  )
-}
-
-const MenuItem = (props) => {
-  const { menuItem } = props
-
-  return (
-    <li className="main-menu__item text-large">
-      <a
-        className="nav-link" href="#"
-        onClick={e => handlerScroll(e, menuItem.ref)}
-      >
-        {menuItem.text}
-      </a>
-    </li>
-  )
-}
-
-const MenuItemPhone = (props) => {
-  const { text } = props
-
-  return (
-    <li className="main-menu__item text-large">
-      <a className="nav-link" href="#">{text}</a>
-    </li>
   )
 }
 

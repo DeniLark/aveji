@@ -114,6 +114,7 @@ body {
   background-color: colors.$colorMain;
   border-radius: 5px;
   outline: auto;
+  transition: all 0.3s ease;
 
   &:not([disabled]):hover,
   &:not([disabled]):focus {

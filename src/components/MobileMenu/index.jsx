@@ -1,8 +1,10 @@
 import { menuItems, phone } from "../../data/linksNavbar"
+import MenuItem from "../MenuItem"
+import MenuItemPhone from "../MenuItemPhone"
 import "./styles.scss"
 
 const MobileMenu = (props) => {
-  const { setIsShowMenu } = props
+  const { setIsShowMenu, menuItems } = props
 
   return (
     <div className="mobile-menu">
@@ -19,27 +21,22 @@ const MobileMenu = (props) => {
         <ul>
           {menuItems.map(item => {
             return (
-              <MenuItem key={item} text={item} />
+              <MenuItem
+                className="main-menu__item text-large"
+                key={item.text}
+                menuItem={item}
+                setIsShowMenu={setIsShowMenu}
+              />
             )
           })}
 
           <div className="mobile-menu__phone">
-            <MenuItem text={phone} />
+            <MenuItemPhone text={phone} />
           </div>
         </ul>
       </div>
 
     </div>
-  )
-}
-
-const MenuItem = (props) => {
-  const { text } = props
-
-  return (
-    <li className="main-menu__item text-large">
-      <a className="nav-link" href="#">{text}</a>
-    </li>
   )
 }
 

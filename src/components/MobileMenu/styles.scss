@@ -1,7 +1,9 @@
+@use "../../styles/colors.scss";
+
 .mobile-menu {
   height: 100vh;
   padding: 20px;
-  background-color: aqua;
+  background-color: colors.$colorBackgrounds;
 
   &__phone {
     margin-top: 120px;

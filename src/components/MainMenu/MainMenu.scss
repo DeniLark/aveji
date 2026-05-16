@@ -1,0 +1,14 @@
+@use "../../styles/colors.scss";
+
+.main-menu {
+
+  &__wrapper {
+    width: 30%;
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+  }
+}

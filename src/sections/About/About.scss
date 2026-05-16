@@ -1,0 +1,36 @@
+.about {
+  margin-bottom: 120px;
+  display: flex;
+
+  &__text-block,
+  &__title-block {
+    width: 50%;
+  }
+
+  &__title {
+    width: 70%;
+  }
+
+  &__text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 65%;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__info-item {
+    width: 146px;
+  }
+}

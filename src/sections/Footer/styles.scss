@@ -1,0 +1,12 @@
+.footer {
+  padding-bottom: 16px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+
+  &__social {
+    display: flex;
+    gap: 40px;
+  }
+}

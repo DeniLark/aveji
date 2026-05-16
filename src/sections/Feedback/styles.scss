@@ -1,0 +1,31 @@
+.feedback {
+  margin-bottom: 120px;
+  display: flex;
+
+  &__image-block,
+  &__form-block {
+    width: 50%;
+  }
+
+  &__title {
+    margin-bottom: 32px;
+  }
+
+  &__form {
+    margin-top: 72px;
+    width: 80%;
+  }
+}
+
+.form {
+  &__input {
+    width: 100%;
+    margin-bottom: 16px;
+    border: none;
+    border-bottom: 1px solid #000000;
+  }
+
+  .btn {
+    margin-bottom: 40px;
+  }
+}

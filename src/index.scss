@@ -1,0 +1,117 @@
+@use "./styles/colors.scss";
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  color: colors.$colorText;
+  font-size: 16px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 32px;
+}
+
+// typography
+.text-specific {
+  font-size: 12px;
+}
+
+.text-normal {
+  font-size: 16px;
+}
+
+.text-large-bold {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.text-large {
+  font-size: 18px;
+}
+
+.h3 {
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.h2 {
+  font-size: 48px;
+  font-weight: normal;
+}
+
+.h1 {
+  font-size: 72px;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+// @media (max-width: 768px) {
+@media (max-width: 400px) {
+  .h3 {
+    font-size: 24px;
+  }
+
+  .h2 {
+    font-size: 28px;
+  }
+
+  .h1 {
+    font-size: 32px;
+  }
+}
+
+// .btn-secondary {
+.link {
+  color: colors.$colorMain;
+  font-size: 18px;
+  border-bottom: 1px solid #212529;
+  transition: all 0.3s ease;
+  text-decoration: none;
+
+  &:hover {
+    color: colors.$colorAccent;
+    border-color: colors.$colorAccent;
+  }
+}
+
+// .btn-primary {
+.btn {
+  padding: 12px 20px;
+  color: #FFFFFF;
+  background-color: colors.$colorMain;
+  border-radius: 5px;
+  outline: auto;
+
+  &:not([disabled]):hover,
+  &:not([disabled]):focus {
+    color: colors.$colorMain;
+    background-color: colors.$colorAccent;
+  }
+
+  &:disabled {
+    opacity: 50%;
+  }
+}
+
+// ссылки в хедере и футере
+.nav-link {
+  text-decoration: none;
+  color: colors.$colorMain;
+  transition: color 0.3s ease;
+
+  &:hover {
+    text-decoration: underline;
+    color: colors.$colorText;
+  }
+
+}

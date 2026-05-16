@@ -1,0 +1,36 @@
+.how-we-work {
+  margin-bottom: 120px;
+  display: flex;
+
+  &__title-block,
+  &__text-block {
+    width: 50%;
+  }
+
+  &__title {
+    width: 70%;
+  }
+
+  &__text {
+    width: 44%;
+    margin-bottom: 44px;
+    margin-top: 22px;
+  }
+
+  &__algorithm {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.algorithm-item {
+  display: flex;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 24px;
+
+  &__title,
+  &__text {
+    width: 50%;
+  }
+}

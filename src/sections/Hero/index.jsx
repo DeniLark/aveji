@@ -19,6 +19,10 @@ const Hero = () => {
         <div className="hero__text">
           <p>Мы можем произвести любую мебель для вашего проекта и найти производственное решение любой задумки.</p>
 
+          <div className="hero__text-link">
+            <a className="link" href="#">Заказать проект</a>
+          </div>
+
           <img src={HeroImage2} />
         </div>
         <div className="hero__image">

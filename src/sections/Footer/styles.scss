@@ -5,6 +5,13 @@
   justify-content: space-between;
   align-items: end;
 
+  @media (max-width: 950px) {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+  }
+
   &__social {
     display: flex;
     gap: 40px;

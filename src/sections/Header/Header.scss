@@ -1,5 +1,47 @@
+@use "../../styles/colors";
+
 .header {
   display: flex;
   justify-content: space-between;
   padding: 12px 0;
+  position: relative;
+
+  @media (max-width: 600px) {
+    align-items: center;
+  }
+
+  &__mobile-menu {
+    position: absolute;
+    background-color: colors.$colorBackgrounds;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+  }
+
+  .btn-show-mobile-menu {
+    display: none;
+    width: 35px;
+    height: 20px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: end;
+    border: none;
+
+    span {
+      width: 100%;
+      height: 2px;
+      background-color: black;
+      display: inline-block;
+
+      &.small {
+        width: 60%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      display: flex;
+
+    }
+  }
 }

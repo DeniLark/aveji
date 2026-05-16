@@ -24,6 +24,10 @@ const About = () => {
         <h2 className="h2 about__title">
           Более 5 лет создаем мебель для вашего комфорта
         </h2>
+
+        <h2 className="h2 about__title--mobile">
+          О компании
+        </h2>
       </div>
       <div className="about__text-block">
         <div className="about__text">

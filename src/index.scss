@@ -55,8 +55,9 @@ body {
   text-transform: uppercase;
 }
 
-// @media (max-width: 768px) {
-@media (max-width: 400px) {
+@media (max-width: 768px) {
+
+  // @media (max-width: 400px) {
   .h3 {
     font-size: 24px;
   }
@@ -67,6 +68,28 @@ body {
 
   .h1 {
     font-size: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  // @media (max-width: 400px) {
+  .h3 {
+    font-size: 20px;
+  }
+
+  .h2 {
+    font-size: 20px;
+  }
+
+  .h1 {
+    font-size: 20px;
   }
 }
 

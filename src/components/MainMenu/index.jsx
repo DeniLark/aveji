@@ -1,6 +1,5 @@
+import { menuItems, phone } from "../../data/linksNavbar"
 import "./MainMenu.scss"
-
-const menuItems = ["О нас", "Проекты", "Материалы", "Отзывы"]
 
 const MainMenu = () => {
   return (
@@ -15,7 +14,7 @@ const MainMenu = () => {
             })}
           </div>
           <div className="main-menu__phone">
-            <MenuItem text="+7 999 999 99 99" isPhone />
+            <MenuItem text={phone} />
           </div>
         </ul>
       </nav>

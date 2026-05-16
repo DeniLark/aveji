@@ -1,3 +1,4 @@
+import { useRef } from "react"
 import About from "./sections/About"
 import Feedback from "./sections/Feedback"
 import Footer from "./sections/Footer"
@@ -8,16 +9,19 @@ import Projects from "./sections/Projects"
 import Reviews from "./sections/Reviews"
 
 function App() {
+  const feedbackRef = useRef(null)
 
   return (
     <div className="container">
       <Header />
-      <Hero />
+      <Hero feedbackRef={feedbackRef} />
       <About />
       <HowWeWork />
       <Projects />
       <Reviews />
-      <Feedback />
+      <div ref={feedbackRef}>
+        <Feedback />
+      </div>
       <Footer />
     </div>
   )

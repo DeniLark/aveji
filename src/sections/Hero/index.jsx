@@ -1,8 +1,13 @@
 import "./Hero.scss"
 import HeroImage1 from "../../assets/hero1.jpg"
 import HeroImage2 from "../../assets/hero2.jpg"
+import { handlerScroll } from "../../utilities/scroll"
 
-const Hero = () => {
+
+
+const Hero = (props) => {
+  const { feedbackRef } = props
+
   return (
     <section className="hero">
       <div className="hero__header">
@@ -11,7 +16,12 @@ const Hero = () => {
         </div>
         <div className="hero__link">
           <div>
-            <a className="link" href="#">Заказать проект</a>
+            <a
+              className="link" href="#"
+              onClick={e => handlerScroll(e, feedbackRef)}
+            >
+              Заказать проект
+            </a>
           </div>
         </div>
       </div>
@@ -20,7 +30,12 @@ const Hero = () => {
           <p>Мы можем произвести любую мебель для вашего проекта и найти производственное решение любой задумки.</p>
 
           <div className="hero__text-link">
-            <a className="link" href="#">Заказать проект</a>
+            <a
+              className="link" href="#"
+              onClick={e => handlerScroll(e, feedbackRef)}
+            >
+              Заказать проект
+            </a>
           </div>
 
           <img src={HeroImage2} />
